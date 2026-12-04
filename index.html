@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0f3f8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Алексеева Лилия, менеджер по оптовым продажам «Лента PRO». Оптовые закупки для организаций, подбор ассортимента и помощь с оформлением договоров.">
+  <title>Алексеева Лилия — оптовые продажи «Лента PRO»</title>
+  <link rel="icon" type="image/svg+xml" href="./lenta-pro.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./card.js" defer></script>
+</head>
+<body>
+  <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 18 18 0 0 1-7.9-2.8 18 18 0 0 1-5.5-5.5 18 18 0 0 1-2.8-8A2 2 0 0 1 5.6 3.4h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.5 2.1l-1.3 1.2a14 14 0 0 0 5.5 5.5l1.2-1.3a2 2 0 0 1 2.1-.5l2.2.4a2 2 0 0 1 1.7 1.6Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5l3 1.6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9M8 5.25l8 4.5"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20 13.5 13.5 20a1.8 1.8 0 0 1-2.5 0L4 13V4h9l7 7a1.8 1.8 0 0 1 0 2.5Z"/><circle cx="8.5" cy="8.5" r="1"/></symbol>
+    <symbol id="i-document" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m3 17 5-5 4 4 4-5 5 6"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM15 15h3v3h3v3h-6zM21 13v2M12 12h1m-1 6v3"/></symbol>
+  </svg>
+
+  <main class="card" aria-labelledby="name">
+    <section class="identity">
+      <header class="brand">
+        <img src="./lenta-pro.svg" width="136" height="48" alt="Лента PRO">
+      </header>
+      <h1 id="name">Алексеева Лилия</h1>
+      <p class="role">Менеджер по оптовым продажам</p>
+    </section>
+
+    <section class="contact" aria-label="Контакты">
+      <div class="number-row">
+        <a class="number" href="tel:+79113310354">+7 911 331 03 54</a>
+        <button class="copy number-copy" id="copy-number" type="button" aria-label="Скопировать номер" title="Скопировать номер">
+          <svg aria-hidden="true"><use href="#i-copy"/></svg>
+        </button>
+      </div>
+      <p id="copy-status" class="copy-status" role="status"></p>
+      <p class="hours"><svg aria-hidden="true"><use href="#i-clock"/></svg><span>Пн–пт, 09:00–17:00</span></p>
+      <div class="actions">
+        <a class="button primary" href="tel:+79113310354"><svg aria-hidden="true"><use href="#i-phone"/></svg>Позвонить</a>
+      </div>
+      <div class="save">
+        <a class="button" id="save-image" href="./lenta-pro-vizitka.png"><svg aria-hidden="true"><use href="#i-image"/></svg>Сохранить визитку</a>
+        <a class="button qr-button" id="qr-open" href="./contact-qr.svg" aria-label="Показать QR-код контакта"><svg aria-hidden="true"><use href="#i-qr"/></svg></a>
+      </div>
+    </section>
+
+    <section class="services" aria-labelledby="services-title">
+      <h2 id="services-title">Вопросы по закупкам</h2>
+      <ul class="service-list">
+        <li><span class="service-icon"><svg aria-hidden="true"><use href="#i-box"/></svg></span><div><h3>Подбор ассортимента</h3><p>Подбор товаров и проверка наличия</p></div></li>
+        <li><span class="service-icon"><svg aria-hidden="true"><use href="#i-tag"/></svg></span><div><h3>Условия закупки</h3><p>Цены, объёмы и варианты оплаты</p></div></li>
+        <li><span class="service-icon"><svg aria-hidden="true"><use href="#i-document"/></svg></span><div><h3>Заключение договоров</h3><p>Помощь с оформлением документов</p></div></li>
+      </ul>
+    </section>
+  </main>
+
+  <dialog id="qr-dialog" aria-labelledby="qr-title">
+    <form method="dialog"><button class="copy dialog-close" aria-label="Закрыть" autofocus><svg aria-hidden="true"><use href="#i-close"/></svg></button></form>
+    <h2 id="qr-title">Алексеева Лилия</h2>
+    <p>Отсканируйте QR-код камерой другого телефона, чтобы сохранить контакт.</p>
+    <img class="qr-image" src="./contact-qr.svg" width="224" height="224" alt="QR-код рабочего контакта">
+  </dialog>
+
+</body>
+</html>
